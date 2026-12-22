@@ -2,6 +2,7 @@
 #include <cstdint>
 #include <string>
 #include <dlfcn.h>
+#include <vulkan/vulkan.h>
 
 extern "C" JNIEXPORT jstring JNICALL
 Java_com_android3d_MainActivity_getRuntimeReport(JNIEnv* env, jclass) {
